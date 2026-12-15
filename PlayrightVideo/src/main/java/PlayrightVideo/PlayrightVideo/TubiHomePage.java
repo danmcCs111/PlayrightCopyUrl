@@ -6,7 +6,7 @@ import com.microsoft.playwright.Playwright;
 
 public class TubiHomePage 
 {
-	private static final String url = "https://tubitv.com/";
+	private static final String url = "https://tubitv.com/categories";
 	
 	public static void main(String [] args)
 	{

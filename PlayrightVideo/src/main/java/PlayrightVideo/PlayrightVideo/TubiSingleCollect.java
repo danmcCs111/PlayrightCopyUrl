@@ -15,7 +15,7 @@ public class TubiSingleCollect
 		try (Playwright playwright = Playwright.create()) 
 		{
 			Browser browser = playwright.chromium().launch();
-			Page page = PlayrightUtil.navigateAndReturnPage(browser, url);
+			Page page = PlayrightUtil.tubiNavigateAndReturnPage(browser, url);
 			String contentString = page.content();
 			page.close();
 			
